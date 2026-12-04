@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Wallpicker"
+            }
+        ],
+        "Category": "",
+        "Description": "Animated & static wallpaper plugin with custom transitions for Quickshell Wallpicker",
+        "Description[ru]": "Плагин обоев с поддержкой видео, анимаций и переходов для Quickshell Wallpicker",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "org.kde.wallpicker.animated",
+        "License": "GPLv2+",
+        "Name": "Wallpicker Animated",
+        "Name[ru]": "Wallpicker (Анимация и видео)",
+        "Website": "https://kde.org/plasma-desktop"
+    },
+    "Keywords": "wallpaper,video,animated,transitions",
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}
