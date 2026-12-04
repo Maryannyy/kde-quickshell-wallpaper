@@ -14,12 +14,17 @@ A window manager inspired wallpaper changer for KDE Plasma 6 written on quickshe
 ## Dependencies
 - Quickshell
 - KDE Plasma 6.x.x +
-  - Qdbus 6 (usually installed with Plasma) 
+  - Qdbus 6 (usually installed with Plasma)
+- qt6-multimedia
+- python3
+- ffmpeg
+- matugen (optional)
 
 ## Features (who cares lol)
 - Instant file name search (Top bar from screenshot)
 - CLI install helper
 - Background daemon for fast launch
+- Livewallpaper support
 
 ## Installation
 
